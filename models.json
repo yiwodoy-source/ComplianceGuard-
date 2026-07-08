@@ -1,0 +1,55 @@
+﻿
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : {
+                      "models": [
+                        {
+                          "name": "mo
+                    dels/gemini-2.5-f
+                    lash",
+                          "version": 
+                    "001",
+                          
+                    "displayName": 
+                    "Gemini 2.5 
+                    Flash",
+                          
+                    "description": 
+                    "Stable version 
+                    of Gemini 2.5 
+                    Flash, our 
+                    mid-size m...
+RawContent        : HTTP/1.1 200 OK
+                    Vary: X-Origin,Re
+                    ferer,Origin,Acce
+                    pt-Encoding
+                    X-XSS-Protection:
+                     0
+                    X-Frame-Options: 
+                    SAMEORIGIN
+                    X-Content-Type-Op
+                    tions: nosniff
+                    Server-Timing: 
+                    gfet4t7; dur=112
+                    Alt-Svc: 
+                    h3=":443"; ...
+Forms             : {}
+Headers           : {[Vary, X-Origin,
+                    Referer,Origin,Ac
+                    cept-Encoding], [
+                    X-XSS-Protection,
+                     0], [X-Frame-Opt
+                    ions, 
+                    SAMEORIGIN], [X-C
+                    ontent-Type-Optio
+                    ns, nosniff]...}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : System.__ComObjec
+                    t
+RawContentLength  : 22652
+
+
+
